@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Special Message</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b, #86a8e7, #91eae4);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding: 20px;
+  }
+
+  @keyframes gradientAnimation {
+    0% {background-position: 0% 50%}
+    50% {background-position: 100% 50%}
+    100% {background-position: 0% 50%}
+  }
+
+  .message {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 1.2em;
+  }
+</style>
+</head>
+<body>
+<div class="message">
+<h1>MamMbongo, Mbuyisa, Mvemnyama, Manqalela...</h1>
+<p>Intombi entle sele iqumbile, sele ivuka, hayke andithethi xa incumile.</p>
+<p>I know you are extremely mad at me, and I understand tsheri yam. Please do find it in your heart to forgive me mtwam.</p>
+<p>Ndiyakwaz kewena baby awuxoli tu, but khazizame yini Bhelukazi lam elimanz'andonga...</p>
+<p>I miss you, so much.</p>
+</div>
+</body>
+</html>  
